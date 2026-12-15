@@ -1,19 +1,18 @@
-# Nithin Rohit
+### Hi, I'm Nithin Rohit
 
-I am an Electrical Engineering undergraduate at IIT Jodhpur (Minor in VLSI Systems), graduating in 2027. I specialize in Digital Design, FPGA Prototyping, and Hardware Acceleration.
+I'm an Electrical Engineering undergraduate at **IIT Jodhpur** (Minor in VLSI Systems), graduating in June 2027. Most of my work is in **RTL design, FPGA prototyping, hardware-software co-design, and formal verification**.
 
-I am currently working on an end-to-end RTL-to-GDSII physical design flow for a streaming DSP pipeline, targeting a silicon tapeout on the SCL 180nm process.
+Right now I'm working on my B.Tech Project—architecting a streaming genome-sketching ASIC in Verilog and taking it through a 4-metal RTL-to-GDSII flow on 180nm CMOS using Yosys and OpenROAD.
 
-### Core Skills
-* HDLs and Languages: Verilog, SystemVerilog, C/C++, Python, Assembly
-* Hardware and EDA Tools: Vivado, Vivado HLS, Yosys, OpenROAD, ModelSim, Cadence
-* Frameworks: Apache TVM, Linux, PyTorch
-* Domains: RTL Design, Hardware-Software Co-Design, Formal Verification, SoC Architecture
+**Tools & Stack**
+- **HDLs & Languages:** Verilog, SystemVerilog, C/C++, Python, Assembly
+- **Hardware & EDA:** Vivado, Vivado HLS, Yosys, SymbiYosys, OpenROAD, ModelSim, Cadence, STM32CubeIDE
+- **Software & ML:** Apache TVM, Linux, PyTorch, scikit-learn
 
-### Featured Projects
-* [180nm Streaming Genome Sketching ASIC](https://github.com/vkdati/genome-sketch-rtl-to-gds): Designed a multiplier-free ntHash-32 and 4-bank HyperLogLog ASIC, verified bit-accurately in Verilog and taken through a DRC-clean 4-metal RTL-to-GDSII flow.
-* [FPGA Audio Noise Cancellation](#): Offloaded NLMS algorithm to custom IP on Zynq-7020, achieving 14.2x speedup via BRAM/AXI optimizations.
-* [HFT SVM Hardware Accelerator](#): Pipelined Linear SVM architecture on FPGA with 7.4µs latency for sub-10µs trading strategies.
-* [Combinational Equivalence Checker](https://github.com/nithin-2530/Formal-Verification): Formal verification tool using SAT solvers/BDDs to establish functional equivalence and generate counter-examples.
+**Featured Projects**
+- **[180nm Streaming Genome Sketching ASIC](https://github.com/vkdati/genome-sketch-rtl-to-gds)** — Multiplier-free ntHash-32 and 4-bank HyperLogLog design in Verilog, verified bit-accurately and taken through a DRC-clean 0.61 mm² RTL-to-GDSII layout (Yosys + OpenROAD).
+- **[Audio Noise Cancellation on Zynq-7020](https://github.com/nithin-2530/Audio-Noise-Cancellation-HW-SW)** — Partitioned an NLMS adaptive filter between ARM and custom Vivado HLS IP, keeping filter state on-chip to avoid AXI transfer overhead (14.2x speedup over ARM).
+- **[Linear vs. Kernel SVM on FPGA for HFT](https://github.com/nithin-2530/HFT-SVM-FPGA)** — Pipelined Linear SVM vs. RBF Kernel SVM comparison on Zynq-7020 using Vivado HLS (7.4 µs latency, <5% LUT/DSP utilization).
+- **[Industrial Systems Alarms Analyzer](https://github.com/nithin-2530/Industrial-Systems-Alarms-Analyzer)** — Time-series alarm anomaly detection and PCA visualization web app built during my summer internship at IGCAR.
 
-Reach me at: [b23ee1030@iitj.ac.in](mailto:b23ee1030@iitj.ac.in) | [LinkedIn](https://linkedin.com/in/nithin-rohit-aa7069288)
+Contact: [b23ee1030@iitj.ac.in](mailto:b23ee1030@iitj.ac.in) · [LinkedIn](https://linkedin.com/in/nithin-rohit-aa7069288)
