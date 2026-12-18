@@ -10,6 +10,7 @@ Right now I'm working on my B.Tech Project—architecting a streaming genome-ske
 - **Software & ML:** Apache TVM, Linux, PyTorch, scikit-learn
 
 **Featured Projects**
+- **[Cut-Through NASDAQ ITCH-5.0 Hardware Order Book & Risk Gate](https://github.com/nithin-2530/itch50-tick-to-trade)** — Pure SystemVerilog tick-to-trade pipeline (`2,134` LoC): 64-bit MoldUDP64 deframer, 4-way BRAM order table with 1-cycle RAW forwarding, 8-level book, and AXI4-Lite risk gate (`10`-cycle latency, verified with SymbiYosys and Xilinx `xc7` synthesis).
 - **[180nm Streaming Genome Sketching ASIC](https://github.com/vkdati/genome-sketch-rtl-to-gds)** — Multiplier-free ntHash-32 and 4-bank HyperLogLog design in Verilog, verified bit-accurately and taken through a DRC-clean 0.61 mm² RTL-to-GDSII layout (Yosys + OpenROAD).
 - **[AXI4-Lite to APB4 Bridge & Verification Suite](https://github.com/nithin-2530/axi4lite-apb-bridge)** — Parameterized SystemVerilog bridge handling skewed AW/W arrivals and APB4 wait states, verified with a 529-transaction testbench, SymbiYosys k-induction proofs, and 3 protocol bug-injection checks.
 - **[Audio Noise Cancellation on Zynq-7020](https://github.com/nithin-2530/Audio-Noise-Cancellation-HW-SW)** — Partitioned an NLMS adaptive filter between ARM and custom Vivado HLS IP, keeping filter state on-chip to avoid AXI transfer overhead (14.2x speedup over ARM).
