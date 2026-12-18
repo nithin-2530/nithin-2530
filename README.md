@@ -11,6 +11,7 @@ Right now I'm working on my B.Tech Project—architecting a streaming genome-ske
 
 **Featured Projects**
 - **[180nm Streaming Genome Sketching ASIC](https://github.com/vkdati/genome-sketch-rtl-to-gds)** — Multiplier-free ntHash-32 and 4-bank HyperLogLog design in Verilog, verified bit-accurately and taken through a DRC-clean 0.61 mm² RTL-to-GDSII layout (Yosys + OpenROAD).
+- **[AXI4-Lite to APB4 Bridge & Verification Suite](https://github.com/nithin-2530/axi4lite-apb-bridge)** — Parameterized SystemVerilog bridge handling skewed AW/W arrivals and APB4 wait states, verified with a 529-transaction testbench, SymbiYosys k-induction proofs, and 3 protocol bug-injection checks.
 - **[Audio Noise Cancellation on Zynq-7020](https://github.com/nithin-2530/Audio-Noise-Cancellation-HW-SW)** — Partitioned an NLMS adaptive filter between ARM and custom Vivado HLS IP, keeping filter state on-chip to avoid AXI transfer overhead (14.2x speedup over ARM).
 - **[Linear vs. Kernel SVM on FPGA for HFT](https://github.com/nithin-2530/HFT-SVM-FPGA)** — Pipelined Linear SVM vs. RBF Kernel SVM comparison on Zynq-7020 using Vivado HLS (7.4 µs latency, <5% LUT/DSP utilization).
 - **[Apache TVM Hardware Kernel Optimization](https://github.com/nithin-2530/tvm-hardware-kernels)** — Manual TensorIR (`s_tir`) scheduling, custom grid-search tile tuning, and `Dense + Bias + ReLU` operator fusion on AVX2 CPUs (144.26 GFLOPs, 71.50x speedup over default).
